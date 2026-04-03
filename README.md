@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="thumbnail46.png" width="800">
+</p>
+---
+
 # 🌿 Iris Clustering using Principal Component Analysis (PCA)
 
 ## 📌 Project Overview
@@ -79,7 +84,7 @@ The app displays:
 ## 🔗 Project Links
 - 💼 LinkedIn: https://www.linkedin.com/in/senthamil45  
 - 🌍 Portfolio: https://senthamill.vercel.app/  
-- 💻 GitHub: https://github.com/selvan-01/Plant-Iris-Clustering-using_Principal-Component-Analysis.git  
+- 💻 GitHub: https://github.com/selvan-01 
 
 ---
 
